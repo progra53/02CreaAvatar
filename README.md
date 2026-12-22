@@ -1,1 +1,1 @@
-# 02CreaAvatar
+#  CreaAvatar:  Mixamo -> Riggle -> Shapeweld -> XR Animator
