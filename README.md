@@ -15,3 +15,16 @@
 4. **(d) Usar en XR Animator**
    - **Compatibilidad de versiones:** XR Animator soporta tanto VRM 0.x como VRM 1.0.
    - **Recomendación práctica:** Prueba primero cargar el archivo VRM 1.0 directo de Riggle en XR Animator. Si notas algún error en las articulaciones o expresiones, utiliza entonces el archivo convertido a VRM 0.x de Shapeweld (que suele tener mayor estabilidad en programas de seguimiento facial).
+
+## Mixamo
+Mixamo es una plataforma web gratuita de *Adobe* que automatiza la creación de esqueletos (rigging) y la animación de personajes en 3D. Está diseñada para que desarrolladores, creadores de contenido y artistas puedan animar modelos rápidamente desde el navegador sin tener que construir huesos ni animar fotograma por fotograma desde cero.
+
+**Funciones principales**
+   - **Biblioteca de personajes listos para usar.** Ofrece decenas de modelos 3D gratuitos (humanoides, estilizados, de fantasía o ciencia ficción) que ya vienen estructurados y listos para descargar.
+   - **Auto-Rigging (Esqueleto automático).** Permite subir tus propios modelos 3D estáticos (en formatos .fbx, .obj o .zip). Solo tienes que marcar dónde están la barbilla, muñecas, codos, rodillas e ingle, y su algoritmo genera un esqueleto humanoide completo con pesos asignados en segundos.
+   - **Catálogo de animaciones de captura de movimiento (Mocap).** Cuenta con miles de movimientos grabados por actores reales (caminar, saltar, bailar, pelear, gestos cotidianos) que se adaptan automáticamente a cualquier personaje de la plataforma.
+   - **Ajustes y exportación estándar.** Permite modificar parámetros de cada animación —como la velocidad (Overdrive) o la separación de los brazos (Character Arm Space)— antes de descargar el archivo en formatos como .fbx o .dae para usarlo en Blender, Unity, Unreal Engine o conversores a VRM.
+
+**Lo que debes saber antes de usarlo**
+   - **Costo y acceso.** Es completamente gratis; solo necesitas iniciar sesión con una cuenta gratuita de Adobe (Adobe ID), sin requerir suscripción de pago a Creative Cloud.
+   - **Limitación facial.** Mixamo articula únicamente el cuerpo y los dedos de las manos. Sus personajes y su sistema de auto-rigging no incluyen huesos faciales ni expresiones (blendshapes) para hablar o parpadear, por lo que para usarlos como avatares de streaming (como en XR Animator) es necesario añadirles las expresiones en otra herramienta.
