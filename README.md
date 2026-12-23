@@ -39,5 +39,9 @@ Riggle es una plataforma web automatizada diseñada para convertir modelos 3D es
 
 **Lo que debes saber antes de usarlo**
    - **Modelo de precios (Freemium).** Permite generar y descargar tu primer modelo de forma gratuita, mientras que los avatares adicionales requieren créditos o un plan de pago.
+   - **1 descarga gratuita al mes.** Cada cuenta gratuita recibe 10 tokens al mes y descargar un archivo .vrm terminado cuesta exactamente 10 tokens. Los tokens mensuales no se acumulan si no los usas.
+   - **Pruebas y reintentos ilimitados.** Subir modelos, colocar los marcadores faciales, generar los videos de vista previa con las expresiones y volver a intentarlo si algo salió mal es **completamente gratis.** Solo gastas tus 10 tokens en el momento en que decides descargar el archivo final.
+   - **Re-descargas sin costo.** Si ya descargaste un modelo usando tus tokens del mes, puedes volver a descargarlo más adelante las veces que quieras sin gastar tokens adicionales.
+   - **Generación desde imagen (solo de pago).** Si en lugar de subir un modelo 3D (como el .fbx de Mixamo) subes una imagen PNG/JPG para que Riggle cree el cuerpo 3D desde cero, el proceso cuesta **15 tokens**, por lo que no alcanza con la cuota gratuita mensual.
    - **Formato de salida.** Exporta únicamente en la especificación VRM 1.0. Si el programa donde vas a usar el avatar solo admite la versión anterior (VRM 0.x), necesitarás pasar el archivo resultante por un conversor externo como Shapeweld.
 
