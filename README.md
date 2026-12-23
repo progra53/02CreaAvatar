@@ -28,3 +28,16 @@ Mixamo es una plataforma web gratuita de *Adobe* que automatiza la creación de 
 **Lo que debes saber antes de usarlo**
    - **Costo y acceso.** Es completamente gratis; solo necesitas iniciar sesión con una cuenta gratuita de Adobe (Adobe ID), sin requerir suscripción de pago a Creative Cloud.
    - **Limitación facial.** Mixamo articula únicamente el cuerpo y los dedos de las manos. Sus personajes y su sistema de auto-rigging no incluyen huesos faciales ni expresiones (blendshapes) para hablar o parpadear, por lo que para usarlos como avatares de streaming (como en XR Animator) es necesario añadirles las expresiones en otra herramienta.
+
+## Riggle
+Riggle es una plataforma web automatizada diseñada para convertir modelos 3D estándar (como personajes de Mixamo) en avatares VRM funcionales con expresiones faciales, sin necesidad de usar programas complejos como Blender o Unity Riggle.
+
+**Funciones principales**
+   - **Generación automática de expresiones (Blendshapes)**. Si subes un modelo 3D que solo tiene esqueleto corporal pero no mueve la cara (como ocurre al exportar desde Mixamo), Riggle crea automáticamente las deformaciones faciales necesarias para sincronizar los labios al hablar (vocales A, E, I, O, U), parpadear y mostrar emociones básicas.
+   - **Configuración guiada sin código.** Solo te pide colocar marcadores visuales sobre los ojos y la boca de tu personaje en el navegador para calcular cómo debe deformarse la malla del rostro.
+   - **Conversión directa a VRM 1.0.** Empaqueta la geometría, las texturas, el esqueleto y las expresiones nuevas en un archivo vrm listo para usarse en aplicaciones de VTubing, metaversos o seguimiento por cámara.
+
+**Lo que debes saber antes de usarlo**
+   - **Modelo de precios (Freemium).** Permite generar y descargar tu primer modelo de forma gratuita, mientras que los avatares adicionales requieren créditos o un plan de pago.
+   - **Formato de salida.** Exporta únicamente en la especificación VRM 1.0. Si el programa donde vas a usar el avatar solo admite la versión anterior (VRM 0.x), necesitarás pasar el archivo resultante por un conversor externo como Shapeweld.
+
